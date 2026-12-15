@@ -150,6 +150,9 @@ importers:
       highlight.js:
         specifier: ^11.10.0
         version: 11.10.0
+      hls.js:
+        specifier: ^1.6.0
+        version: 1.7.5
       html-to-image:
         specifier: ^1.11.13
         version: 1.11.13
@@ -2836,6 +2839,9 @@ packages:
     hasBin: true
     peerDependencies:
       vite: 6.4.2
+
+  hls.js@1.7.5:
+    resolution: {integrity: sha512-QeE7+eC4fQ5LoeUbfg86tf6M5Nr9LMPMtRCRN42SsKM7AAKGjNULFFlWfKlNZDtBbFBmwQ8VM/pKIcx7TvNE5g==}
 
   hookable@5.5.3:
     resolution: {integrity: sha512-Yc+BQe8SvoXH1643Qez1zqLRmbA5rCL+sSmk6TVos0LWVfNIB7PGncdlId77WzLGSIB5KaWgTaNTs2lNVEI6VQ==}
@@ -7902,6 +7908,8 @@ snapshots:
       - tsx
       - utf-8-validate
       - yaml
+
+  hls.js@1.7.5: {}
 
   hookable@5.5.3: {}
 

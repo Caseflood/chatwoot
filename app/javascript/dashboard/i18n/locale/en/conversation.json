@@ -453,6 +453,18 @@
       "HOLD_FAILED": "Couldn't update the hold. Please try again.",
       "VIEW_CHAT_HISTORY": "View chat history",
       "GO_TO_CONVERSATION": "Go to conversation thread"
+    },
+    "CASEFLOOD_SCREEN": {
+      "BUTTON": "Screen",
+      "TOOLTIP": "Watch their screen around this message",
+      "TITLE": "Their screen",
+      "SENT_AT": "Message sent at {time}",
+      "DESKTOP": "Desktop",
+      "APP": "Caseflood app",
+      "LOADING": "Loading the recording…",
+      "NONE": "No screen was recorded around this message.",
+      "ERROR": "Couldn’t load the recording.",
+      "CLOSE": "Close"
     }
   },
   "EMAIL_TRANSCRIPT": {

@@ -46,6 +46,7 @@ import WhatsappFlowResponseBubble from './bubbles/WhatsappFlowResponse.vue';
 import WhatsappReferral from './bubbles/Text/WhatsappReferral.vue';
 
 import MessageError from './MessageError.vue';
+import WatchScreen from './caseflood/WatchScreen.vue';
 import ForwardEmailPanel from './forward/ForwardEmailPanel.vue';
 import ForwardedEmailBanner from './forward/ForwardedEmailBanner.vue';
 import ContextMenu from 'dashboard/modules/conversations/components/MessageContextMenu.vue';
@@ -566,6 +567,12 @@ const avatarTooltip = computed(() => {
   return `${t('CONVERSATION.SENT_BY')} ${avatarInfo.value.name}`;
 });
 
+const showCasefloodScreen = computed(
+  () =>
+    (props.sourceId || '').startsWith('caseflood:') &&
+    (props.messageType === MESSAGE_TYPES.INCOMING || props.private)
+);
+
 const setupHighlightTimer = () => {
   if (Number(route.query.messageId) !== Number(props.id)) {
     return;
@@ -648,6 +655,11 @@ provideMessageContext({
         />
         <ForwardedEmailBanner v-if="isForwardedEmail" />
         <Component :is="componentToRender" />
+        <WatchScreen
+          v-if="showCasefloodScreen"
+          :conversation-id="conversationId"
+          :message-id="id"
+        />
       </div>
       <MessageError
         v-if="contentAttributes.externalError"
