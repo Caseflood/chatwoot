@@ -132,14 +132,14 @@ onBeforeUnmount(stopPlayer);
             :label="t('CONVERSATION.CASEFLOOD_SCREEN.DESKTOP')"
             size="sm"
             :variant="scope === 'desktop' ? 'solid' : 'faded'"
-            color="slate"
+            :color="scope === 'desktop' ? 'blue' : 'slate'"
             @click="pick('desktop')"
           />
           <Button
             :label="t('CONVERSATION.CASEFLOOD_SCREEN.APP')"
             size="sm"
             :variant="scope === 'app' ? 'solid' : 'faded'"
-            color="slate"
+            :color="scope === 'app' ? 'blue' : 'slate'"
             @click="pick('app')"
           />
         </div>
